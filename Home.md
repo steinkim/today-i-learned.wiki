@@ -1,3 +1,4 @@
 Welcome to the today-i-learned wiki!
 
-* TypeScript 스터디 프로젝트
+## TypeScript 스터디 프로젝트
+* [TypeScript in 5 minutes](https://github.com/steinkim/today-i-learned/wiki/TypeScript-in-5-minutes)
