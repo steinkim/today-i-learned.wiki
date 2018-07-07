@@ -1,5 +1,3 @@
-# TypeScript in 5 minutes
-
 js하고 다르게 새로 추가된 것 위주로 정리.
 
 ## Type annotations
