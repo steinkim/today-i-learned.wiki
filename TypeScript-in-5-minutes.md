@@ -1,5 +1,12 @@
 js하고 다르게 새로 추가된 것 위주로 정리.
 
+## 설치
+
+```sh
+# tsc 라는 커맨드 프로그램이 설치된다.
+yarn add global typescript
+```
+
 ## Type annotations
 
 ```typescript
@@ -62,3 +69,7 @@ constructor의 파라미터 앞에 public 키워드를 붙이면 자동으로 �
 tsc greeter.ts # produce greeter.js
 # run js. on browser by html or use node.
 ```
+
+## Reference
+
+[TypeScript in 5 minutes - TypeScript official documentation](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
