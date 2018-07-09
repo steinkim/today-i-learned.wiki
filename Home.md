@@ -1,7 +1,7 @@
 Welcome to the today-i-learned wiki!
 
 ## Ruby/Rails
-* M2M on RoR caveats (작성 중)
+* [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 
 ## TypeScript
 * [TypeScript in 5 minutes](https://github.com/steinkim/today-i-learned/wiki/TypeScript-in-5-minutes)
