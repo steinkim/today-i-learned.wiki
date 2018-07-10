@@ -8,7 +8,7 @@ let isDone: boolean = false
 
 와 같이 선언.
 
-Boolean, Number, String은 trivial하니까 넘어간다. 특이한 점은 lowercase라는 것.
+boolean, number, string은 trivial하니까 넘어간다. 특이한 점은 lowercase라는 것.
 
 ## Array
 
