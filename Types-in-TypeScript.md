@@ -1,5 +1,3 @@
-# Types in TypeScript
-
 ## 타입 선언
 
 ```typescript
