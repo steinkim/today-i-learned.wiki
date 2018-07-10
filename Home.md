@@ -4,6 +4,7 @@ Welcome to the today-i-learned wiki!
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 
 ## TypeScript
+[자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
 * [TypeScript in 5 minutes](https://github.com/steinkim/today-i-learned/wiki/TypeScript-in-5-minutes)
 * [Types in TypeScript](https://github.com/steinkim/today-i-learned/wiki/Types-in-TypeScript)
 
