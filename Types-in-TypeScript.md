@@ -105,4 +105,10 @@ let someValue: any = "this is a string";
 let strLength: number = (someValue as string).length;
 ```
 
+## Reference
+
+* [Basic Types - TypeScript](https://www.typescriptlang.org/docs/handbook/basic-types.html)\
+
+---
+
 [Advanced types in TypeScript]()에서 계속.
