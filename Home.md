@@ -5,7 +5,7 @@ Welcome to the today-i-learned wiki!
 
 ## TypeScript
 * [TypeScript in 5 minutes](https://github.com/steinkim/today-i-learned/wiki/TypeScript-in-5-minutes)
-* Types in TypeScript (작성 중)
+* [Types in TypeScript](https://github.com/steinkim/today-i-learned/wiki/Types-in-TypeScript)
 
 ## k8s
 * [From Docker to Kubernetes](https://github.com/steinkim/today-i-learned/wiki/From-Docker-to-Kubernetes)
