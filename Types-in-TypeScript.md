@@ -24,7 +24,7 @@ let tuple: [number, string];
 tuple = [1, 'hello'] // OK
 tuple = ['hello', 1] // Error
 ```
-인덱스 2부터도 set, get이 모두 가능하다. 가능한 type은 number | string ([union type]())이다.
+인덱스 2부터는 타입이 number | string ([union type]())이다.
 
 ## Enum
 
