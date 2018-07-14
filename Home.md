@@ -1,6 +1,6 @@
 Welcome to the today-i-learned wiki!
 
-## Ruby / Rails
+## Ruby/Rails
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 
 ## TypeScript
