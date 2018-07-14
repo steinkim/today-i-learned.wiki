@@ -157,3 +157,144 @@ interface NumberDictionary {
     name: string;      // error, the type of 'name' is not a subtype of the indexer. dict['name']: string doesn't make sense. 'name' --> should map to number, not string.
 }
 ```
+
+## Class types
+
+인터페이스에서 선언된 변수, 메소드들은 모두 public이다:
+
+```typescript
+interface ClockInterface {
+    currentTime: Date;
+    setTime(d: Date);
+}
+
+class Clock implements ClockInterface {
+    currentTime: Date;
+    setTime(d: Date) {
+        this.currentTime = d;
+    }
+    constructor(h: number, m: number) { }
+}
+```
+
+constructor, new 같은 생성자들은 interface 내부에서 선언하고 그걸 구현한다한들 구현한 것으로 취급되지 않는다.
+자세한 이유는 [공식 문서](https://www.typescriptlang.org/docs/handbook/interfaces.html) 를 참조.
+
+```typescript
+interface ClockConstructor {
+    new (hour: number, minute: number);
+}
+
+class Clock implements ClockConstructor {
+    currentTime: Date;
+    constructor(h: number, m: number) { }
+}
+```
+
+생성자를 인터페이스로 선언한 후 구현하도록 하려면 다음과 같이 길게 해야 한다:
+
+```typescript
+interface ClockConstructor {
+    new (hour: number, minute: number): ClockInterface;
+}
+interface ClockInterface {
+    tick();
+}
+
+function createClock(ctor: ClockConstructor, hour: number, minute: number): ClockInterface {
+    return new ctor(hour, minute);
+}
+
+class DigitalClock implements ClockInterface {
+    constructor(h: number, m: number) { }
+    tick() {
+        console.log("beep beep");
+    }
+}
+class AnalogClock implements ClockInterface {
+    constructor(h: number, m: number) { }
+    tick() {
+        console.log("tick tock");
+    }
+}
+
+let digital = createClock(DigitalClock, 12, 17);
+let analog = createClock(AnalogClock, 7, 32);
+```
+일종의 팩토리 패턴으로 보임.
+
+클래스가 생성자를 선언한 인터페이스를 구현하도록 하려면 parameter에서 그 인터페이스를 type으로 가지도록 선언하면 된다.
+
+*왜 이렇게 디자인했을까...*
+
+## Extending interfaces
+
+```typescript
+interface Shape {
+    color: string;
+}
+
+interface PenStroke {
+    penWidth: number;
+}
+
+interface Square extends Shape, PenStroke {
+    sideLength: number;
+}
+
+let square = <Square>{};
+square.color = "blue";
+square.sideLength = 10;
+square.penWidth = 5.0;
+```
+
+## Hybrid types
+
+오브젝트이면서, 함수도 되는 아이들.
+
+```typescript
+interface Counter {
+    (start: number): string;
+    interval: number;
+    reset(): void;
+}
+
+function getCounter(): Counter {
+    let counter = <Counter>function (start: number) { };
+    counter.interval = 123;
+    counter.reset = function () { };
+    return counter;
+}
+
+let c = getCounter();
+c(10);
+c.reset();
+c.interval = 5.0;
+```
+
+> When interacting with 3rd-party JavaScript, you may need to use patterns like the above to fully describe the shape of the type.
+
+## Interfaces extending classes
+
+```typescript
+class Control {
+    private state: any;
+}
+
+interface SelectableControl extends Control {
+    select(): void;
+}
+
+class Button extends Control implements SelectableControl {
+    select() { }
+}
+
+class TextBox extends Control {
+    select() { }
+}
+
+// Error: Property 'state' is missing in type 'Image'.
+class Image implements SelectableControl {
+    select() { }
+}
+```
