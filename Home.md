@@ -13,6 +13,7 @@ Welcome to the today-i-learned wiki!
 * [Types in TypeScript](https://github.com/steinkim/today-i-learned/wiki/Types-in-TypeScript)
 * [Variable Declarations](https://github.com/steinkim/today-i-learned/wiki/Variable-Declarations)
 * [Interfaces](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Interfaces)
+* [Classes](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Classes)
 
 ## k8s
 * [From Docker to Kubernetes](https://github.com/steinkim/today-i-learned/wiki/From-Docker-to-Kubernetes)
