@@ -100,7 +100,35 @@ alert("card: " + pickedCard.card + " of " + pickedCard.suit);
 
 ### `this` parameters in callbacks
 
-(더 작성할 예정)
+callback으로 함수를 넘겨줄 때 함수 정의 내에 있는 this는 undefined가 된다. normal function으로 취급되기 때문.
+*(normal function이라는 게 무슨 의미일까? arrow function이 아니라는 걸까? 맞는 듯하다. arrow function 예제 참조)*
+
+```typescript
+interface UIElement {
+    addClickListener(onclick: (this: void, e: Event) => void): void; // onclick은 this를 사용하지 않는다.
+}
+
+class Handler {
+    info: string;
+    onClickBad(this: Handler, e: Event) {
+        // oops, used this here. using this callback would crash at runtime
+        this.info = e.message;
+    }
+}
+let h = new Handler();
+uiElement.addClickListener(h.onClickBad); // error! this를 사용했으므로.
+```
+
+`this: void` 는 콜백 함수에서 어차피 this를 못쓰므로(undefined라서) 그걸 실수하는 걸 컴파일 단계에서 방지해주는 역할을 한다.
+
+만약에 이걸 bypass 하고 싶으면. arrow function을 사용하면 된다. 다음과 같이:
+
+```typescript
+class Handler {
+    info: string;
+    onClickGood = (e: Event) => { this.info = e.message }
+}
+```
 
 ## Overloads
 
@@ -130,5 +158,3 @@ alert("card: " + pickedCard1.card + " of " + pickedCard1.suit);
 let pickedCard2 = pickCard(15);
 alert("card: " + pickedCard2.card + " of " + pickedCard2.suit);
 ```
-
-
