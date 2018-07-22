@@ -15,6 +15,7 @@ Welcome to the today-i-learned wiki!
 * [Interfaces](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Interfaces)
 * [Classes](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Classes)
 * [Functions](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Functions)
+* [Generics](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Generics)
 
 ## k8s
 * [From Docker to Kubernetes](https://github.com/steinkim/today-i-learned/wiki/From-Docker-to-Kubernetes)
