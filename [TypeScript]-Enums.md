@@ -157,4 +157,5 @@ declare enum Enum {
 보통 enum과의 차이점은 이 녀석은 초기화되지 않은 모든 멤버들을 computed로 간주한다는 것이다.
 그리고 이 녀석은 컴파일 시 자바스크립트로 변환되지 않기 때문에, 이미 존재하는 enum type을 나타낼 때에만 써야 한다. 
 보통 사용 예시는 기존의 자바스크립트 라이브러리를 타입스크립트 형태로 선언하는 것이다. @types 를 말하는 것인듯?
-더 알아봐야 한다.
+
+[더 알아봐야 한다.](https://basarat.gitbooks.io/typescript/docs/types/ambient/intro.html)
