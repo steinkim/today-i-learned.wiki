@@ -2,7 +2,7 @@ Welcome to the today-i-learned wiki!
 
 ## 도메인 주도 설계
 * [지식 탐구](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%A7%80%EC%8B%9D-%ED%83%90%EA%B5%AC)
-* [의사소통과 언어 사용]()
+* [의사소통과 언어 사용](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%EA%B3%BC-%EC%96%B8%EC%96%B4-%EC%82%AC%EC%9A%A9)
 
 ## Ruby/Rails
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
