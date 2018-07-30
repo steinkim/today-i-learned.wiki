@@ -67,9 +67,53 @@ y = x; // Error because x() lacks a location property
 
 ### Function Parameter Bivariance
 
+```typescript
+enum EventType { Mouse, Keyboard }
+
+interface Event { timestamp: number; }
+interface MouseEvent extends Event { x: number; y: number }
+interface KeyEvent extends Event { keyCode: number }
+
+function listenEvent(eventType: EventType, handler: (n: Event) => void) {
+    /* ... */
+}
+
+// Unsound, but useful and common
+listenEvent(EventType.Mouse, (e: MouseEvent) => console.log(e.x + "," + e.y));
+
+// Undesirable alternatives in presence of soundness
+listenEvent(EventType.Mouse, (e: Event) => console.log((<MouseEvent>e).x + "," + (<MouseEvent>e).y));
+listenEvent(EventType.Mouse, <(e: Event) => void>((e: MouseEvent) => console.log(e.x + "," + e.y)));
+
+// Still disallowed (clear error). Type safety enforced for wholly incompatible types
+listenEvent(EventType.Mouse, (e: number) => console.log(e));
+```
+
+MouseEvent라는 더 specific한 function을 넘겨주었으나, listenEvent에서 받은 argument는 Event로 취급된다.
+타입적으로 sound하지는 않지만, javascript에서 흔한 패턴이라 허용한다. 마지막 줄은 Event가 필요한데 number를 주었으므로 뿌뿌.
+
 ### Optional Parameters and Rest Parameters
 
+```typescript
+function invokeLater(args: any[], callback: (...args: any[]) => void) {
+    /* ... Invoke callback with 'args' ... */
+}
+
+// Unsound - invokeLater "might" provide any number of arguments
+invokeLater([1, 2], (x, y) => console.log(x + ", " + y));
+
+// Confusing (x and y are actually required) and undiscoverable
+invokeLater([1, 2], (x?, y?) => console.log(x + ", " + y));
+```
+
+컴파일러 입장에서는 [1,2]를 계산해야만 length를 알기 때문에 args와 callback이 compatible한지 알 수 없어서 그냥 pass를 시킨다.
+즉, `invokeLater([1], (x, y) => console.log(x + ", " +_ y));` 라고 호출해도 컴파일러는 OK할 것임.
+그리고 `(x?, y?) => console.log(x + ", " +_ y));` 에서 함수 body 쪽을 보면 분명히 x, y가 모두 필요함에도 불구하고 x?, y? 같이 optional parameter를 쓰고 있는데
+이것 역시 컴파일러가 함수 body를 evaluate 하기 전에는 type inference 만으로 알아낼 수 없다.
+
 ### Functions with overloads
+
+
 
 ## Enums
 
