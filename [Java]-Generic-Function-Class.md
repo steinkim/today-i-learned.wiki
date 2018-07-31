@@ -131,4 +131,22 @@ class MyClassExample {
 }
 ```
 
-작동하긴 하지만 뭔가 더 나은 방법이 없었나 찜찜하다. 
+작동하긴 하지만 뭔가 더 나은 방법이 없었나 찜찜하다.
+
+## 보너스: instanceof를 이용한 제네릭 메소드로 오버로딩 안되는 상황 극복하기
+
+```java
+    private static <T> void genericMethodExample(T t) throws Exception {
+        if t instanceof int {
+            // do int specific behavior
+        } else if t instanceof double {
+            // do double specific behavior
+        } else if t instanceof long {
+            // do long specific behavior
+        } else {
+            throw new Exception('Unexpected type')
+        }
+    }
+```
+
+예쁜 방법인지는 모르겠지만 굳이 하고 싶다면 이런 방법도 있다... 오버로드로 해결이 안될 때 사용할만한 workaround
