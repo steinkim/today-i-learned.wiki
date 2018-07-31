@@ -37,7 +37,7 @@ class MyClassExample {
 
 개 구리다.
 
-## 1차 시도 - 오버로딩
+## 1차 시도: 오버로딩
 
 함수 이름이라도 같은 걸 써서 간결하게 만들어보자.
 
@@ -70,7 +70,7 @@ class MyClassExample {
 왜인지 `Function<MyClass, Integer>`와 `Function<MyClass, Double>` 등은 다른 타입으로 취급되지 않는다. 따라서 오버로딩이 불가하다.\
 그리고 여전히 똑같은 코드를 세번이나 반복해야 하는 개구린 상황 그대로다.
 
-## 2차 시도 - 제네릭 메소드
+## 2차 시도: 제네릭 메소드
 
 ```java
 class MyClassExample {
@@ -102,7 +102,7 @@ class MyClassExample {
 1. `mapToDouble(v -> (double) v`: cannot cast T to double
 2. `mapToDouble(v -> (Double) v`: 컴파일은 됐는데 실제로 돌려보면 값이 다 날아갔던 것으로 기억
 
-## 일단 내린 해결책 - Bounded type parameter
+## 일단 내린 해결책: Bounded type parameter
 
 [Integer, Double, Long은 모두 Number의 Subclass](https://docs.oracle.com/javase/8/docs/api/java/lang/Number.html)이므로,
 
