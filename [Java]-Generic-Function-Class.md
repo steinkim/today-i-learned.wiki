@@ -104,7 +104,7 @@ class MyClassExample {
 
 ## 일단 내린 해결책 - Bounded type parameter
 
-Integer, Double, Long은 모두 Number라는 Interface를 구현한다. 그러므로,
+Integer, Double, Long은 모두 Number의 Subclass이므로,
 
 ```java
 class MyClassExample {
