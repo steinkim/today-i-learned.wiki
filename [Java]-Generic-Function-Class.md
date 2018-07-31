@@ -104,7 +104,7 @@ class MyClassExample {
 
 ## 일단 내린 해결책 - Bounded type parameter
 
-Integer, Double, Long은 모두 Number의 Subclass이므로,
+[Integer, Double, Long은 모두 Number의 Subclass](https://docs.oracle.com/javase/8/docs/api/java/lang/Number.html)이므로,
 
 ```java
 class MyClassExample {
