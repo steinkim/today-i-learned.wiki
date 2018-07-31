@@ -6,7 +6,8 @@ Welcome to the today-i-learned wiki!
 
 ## Java
 * [Lombok과 상속](https://github.com/steinkim/today-i-learned/wiki/_new)
-* [Generic Function Class](https://github.com/steinkim/today-i-learned/wiki/_new)
+* [Generic Function Class](https://github.com/steinkim/today-i-learned/wiki/%5BJava%5D-Generic-Function-Class)
+
 ## Ruby/Rails
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 
