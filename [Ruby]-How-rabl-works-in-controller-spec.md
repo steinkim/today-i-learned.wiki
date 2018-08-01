@@ -19,3 +19,7 @@ controller spec의 문제라고 결론지었다.
 `render_views` 에서 views가 erb같은 template 이라고 생각해서 필요없다고 판단하고 쓰지 않았는데 이게 원인이었다.
 
 추가해주니 정상적으로 작동함
+
+## Reference
+
+* [Rabl - Testing with RSpec](https://github.com/nesquena/rabl/wiki/Testing-with-rspec)
