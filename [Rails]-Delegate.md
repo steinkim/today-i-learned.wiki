@@ -1,0 +1,1 @@
+https://simonecarletti.com/blog/2009/12/inside-ruby-on-rails-delegate/
