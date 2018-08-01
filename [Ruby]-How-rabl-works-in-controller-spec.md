@@ -1,0 +1,1 @@
+https://github.com/nesquena/rabl/wiki/Testing-with-rspec
