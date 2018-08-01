@@ -10,6 +10,7 @@ Welcome to the today-i-learned wiki!
 ## Ruby/Rails
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 * [How rabl works](https://github.com/steinkim/today-i-learned/wiki/_new)
+* [How ability gem works](https://github.com/steinkim/today-i-learned/wiki/_new)
 
 ## TypeScript
 
