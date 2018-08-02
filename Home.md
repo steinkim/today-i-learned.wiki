@@ -28,6 +28,7 @@ Welcome to the today-i-learned wiki!
 * [Generics](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Generics)
 * [Enums](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Enums)
 * [Type Inference](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Type-Inference)
+* [Type Compatibility](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Type-Compatibility)
 
 ## k8s
 * [From Docker to Kubernetes](https://github.com/steinkim/today-i-learned/wiki/From-Docker-to-Kubernetes)
