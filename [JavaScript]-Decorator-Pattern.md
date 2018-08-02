@@ -122,6 +122,18 @@ class Americano extends Espresso {
     }
 }
 
+function Shot (americano) {
+    americano.cost += 500;
+    return americano;
+}
+
+class DoubleShotAmericano extends Americano {
+    constructor() {
+        super();
+        this = Shot(this);
+    }
+}
+
 class CafeLatte extends Americano {
     constructor() {
         super();
@@ -144,6 +156,8 @@ const cafeLatte = new CafeLatte();
 // { cost: 3500, water: 250, milk: 100 }
 const antoccino = new Antoccino();
 // { cost: 3000, milk: 100 }
+const doubleShotAmericano = new DoubleShotAmericano();
+// { cost: 3500, water: 250 }
 ```
 
 당장은 코드가 더 길어보이겠지만, 다양한 조합의 클래스를 유연하게 만들 수 있는 잠재력을 얻었다.
