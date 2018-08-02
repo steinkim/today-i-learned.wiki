@@ -13,6 +13,10 @@ Welcome to the today-i-learned wiki!
 * [How ability gem works](https://github.com/steinkim/today-i-learned/wiki/_new)
 * [Delegate](https://github.com/steinkim/today-i-learned/wiki/%5BRails%5D-Delegate)
 
+## JavaScript
+
+* [JavaScript Decorator Pattern]()
+
 ## TypeScript
 
 [자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
