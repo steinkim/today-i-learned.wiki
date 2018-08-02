@@ -15,7 +15,7 @@ Welcome to the today-i-learned wiki!
 
 ## JavaScript
 
-* [JavaScript Decorator Pattern]()
+* [Decorator Pattern](https://github.com/steinkim/today-i-learned/wiki/%5BJavaScript%5D-Decorator-Pattern)
 
 ## TypeScript
 
