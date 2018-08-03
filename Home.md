@@ -18,6 +18,8 @@ Welcome to the today-i-learned wiki!
 ## TypeScript
 * [Async/Await과 lodash](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Async-Await%EA%B3%BC-lodash)
 
+### 기본 스터디
+
 [자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
 
 에제 코드를 [TypeScript Playground](http://www.typescriptlang.org/play/) 에서 실행시켜보며 직접 눈으로 확인해볼수 있다.
