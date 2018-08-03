@@ -15,9 +15,9 @@ Welcome to the today-i-learned wiki!
 
 ## JavaScript
 * [Decorator Pattern](https://github.com/steinkim/today-i-learned/wiki/%5BJavaScript%5D-Decorator-Pattern)
-* [Async/Await과 lodash]()
 
 ## TypeScript
+* [Async/Await과 lodash](https://github.com/steinkim/today-i-learned/wiki/%5BJavaScript%5D-Async-Await%EA%B3%BC-lodash)
 
 [자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
 
