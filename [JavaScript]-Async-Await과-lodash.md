@@ -39,7 +39,7 @@ const movie = new Movie();
 const actors = await movie.actors
 ```
 
-마블 어벤져스 1,2,3에 나오는 배우들을 모두 모아보고 싶다고 하자. 여기서 유틸 라이브러리인 [lodash](https://lodash.com/)를 사용하기로 한다.\
+마블 어벤져스 1,2,3에 나오는 배우들을 모두 모아보고 싶다고 하자. 여기서 유틸 라이브러리인 [lodash](https://lodash.com/)를 사용하기로 한다.
 
 ## 돌아가지 않는 코드
 
