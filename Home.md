@@ -14,8 +14,8 @@ Welcome to the today-i-learned wiki!
 * [Delegate](https://github.com/steinkim/today-i-learned/wiki/%5BRails%5D-Delegate)
 
 ## JavaScript
-
 * [Decorator Pattern](https://github.com/steinkim/today-i-learned/wiki/%5BJavaScript%5D-Decorator-Pattern)
+* [Async/Await과 lodash]()
 
 ## TypeScript
 
