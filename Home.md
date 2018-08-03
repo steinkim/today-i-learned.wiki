@@ -10,7 +10,6 @@ Welcome to the today-i-learned wiki!
 ## Ruby/Rails
 * [M2M on RoR](https://github.com/steinkim/today-i-learned/wiki/M2M-on-RoR)
 * [How rabl works](https://github.com/steinkim/today-i-learned/wiki/%5BRuby%5D-How-rabl-works-in-controller-spec)
-* [How ability gem works](https://github.com/steinkim/today-i-learned/wiki/_new)
 * [Delegate](https://github.com/steinkim/today-i-learned/wiki/%5BRails%5D-Delegate)
 
 ## JavaScript
