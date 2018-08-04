@@ -18,6 +18,8 @@ Welcome to the today-i-learned wiki!
 ## TypeScript
 * [Async/Await과 lodash](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Async-Await%EA%B3%BC-lodash)
 
+## GraphQL
+* [기능 조사](https://github.com/steinkim/today-i-learned/wiki/%5BGraphQL%5D-Features)
 ### 기본 스터디
 
 [자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
