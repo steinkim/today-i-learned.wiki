@@ -4,7 +4,7 @@ Welcome to the today-i-learned wiki!
 * [지식 탐구](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%A7%80%EC%8B%9D-%ED%83%90%EA%B5%AC)
 * [의사소통과 언어 사용](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%EA%B3%BC-%EC%96%B8%EC%96%B4-%EC%82%AC%EC%9A%A9)
 * [도메인의 격리](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%98-%EA%B2%A9%EB%A6%AC)
-* [소프트웨어에서 표현되는 모델]()
+* [소프트웨어에서 표현되는 모델](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%97%90%EC%84%9C-%ED%91%9C%ED%98%84%EB%90%98%EB%8A%94-%EB%AA%A8%EB%8D%B8)
 
 ## Java
 * [Generic Function Class](https://github.com/steinkim/today-i-learned/wiki/%5BJava%5D-Generic-Function-Class)
