@@ -5,6 +5,7 @@ Welcome to the today-i-learned wiki!
 * [의사소통과 언어 사용](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%EA%B3%BC-%EC%96%B8%EC%96%B4-%EC%82%AC%EC%9A%A9)
 * [도메인의 격리](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%98-%EA%B2%A9%EB%A6%AC)
 * [소프트웨어에서 표현되는 모델](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%97%90%EC%84%9C-%ED%91%9C%ED%98%84%EB%90%98%EB%8A%94-%EB%AA%A8%EB%8D%B8)
+* [도메인 객체의 생명주기]()
 
 ## Java
 * [Generic Function Class](https://github.com/steinkim/today-i-learned/wiki/%5BJava%5D-Generic-Function-Class)
@@ -17,11 +18,12 @@ Welcome to the today-i-learned wiki!
 ## JavaScript
 * [Decorator Pattern](https://github.com/steinkim/today-i-learned/wiki/%5BJavaScript%5D-Decorator-Pattern)
 
+## GraphQL
+* [기능 조사](https://github.com/steinkim/today-i-learned/wiki/%5BGraphQL%5D-Features)
+
 ## TypeScript
 * [Async/Await과 lodash](https://github.com/steinkim/today-i-learned/wiki/%5BTypeScript%5D-Async-Await%EA%B3%BC-lodash)
 
-## GraphQL
-* [기능 조사](https://github.com/steinkim/today-i-learned/wiki/%5BGraphQL%5D-Features)
 ### 기본 스터디
 
 [자바스크립트 개발자를 위한 타입스크립트](https://ahnheejong.gitbook.io/ts-for-jsdev) 를 참고하는 것도 좋을 듯.
