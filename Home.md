@@ -46,4 +46,4 @@ Welcome to the today-i-learned wiki!
 * [From Docker to Kubernetes](https://github.com/steinkim/today-i-learned/wiki/From-Docker-to-Kubernetes)
 
 ## 기술 외 주제
-* [자신의 대화를 의심해보자]()
+* [자신의 대화법을 의심해보기]()
