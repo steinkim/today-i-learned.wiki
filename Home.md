@@ -7,6 +7,7 @@ Welcome to the today-i-learned wiki!
 * [소프트웨어에서 표현되는 모델](https://github.com/steinkim/today-i-learned/wiki/%5B%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A3%BC%EB%8F%84-%EC%84%A4%EA%B3%84%5D-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%97%90%EC%84%9C-%ED%91%9C%ED%98%84%EB%90%98%EB%8A%94-%EB%AA%A8%EB%8D%B8)
 * [도메인 객체의 생명주기]()
 * [3부 서론]()
+* [유연한 설계]()
 
 ## Java
 * [Generic Function Class](https://github.com/steinkim/today-i-learned/wiki/%5BJava%5D-Generic-Function-Class)
